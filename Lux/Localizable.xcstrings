@@ -1,0 +1,1816 @@
+{
+  "sourceLanguage" : "fr",
+  "strings" : {
+    "." : {
+
+    },
+    "**Grande ouverture** (petit chiffre, f/1.4) = faible profondeur → fond flou. **Petite ouverture** (f/16) = grande profondeur → tout net." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Große Blende** (kleine Zahl, f/1.4) = geringe Tiefe → unscharfer Hintergrund. **Kleine Blende** (f/16) = große Tiefe → alles scharf."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Wide aperture** (small number, f/1.4) = shallow depth → blurred background. **Small aperture** (f/16) = large depth → everything sharp."
+          }
+        }
+      }
+    },
+    "**Même exposition = même quantité d'eau à atteindre.** Le robinet (ouverture) règle le débit, le temps (vitesse) sa durée. L'ISO règle la sensibilité du réceptacle : plus il est élevé, moins il faut d'eau (de lumière)." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Gleiche Belichtung = gleiche zu erreichende Wassermenge.** Der Hahn (Blende) regelt den Durchfluss, die Zeit (Belichtungszeit) seine Dauer. ISO regelt die Empfindlichkeit des Behälters: je höher, desto weniger Wasser (Licht) nötig."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Same exposure = same amount of water to reach.** The tap (aperture) sets the flow, the time (speed) its duration. ISO sets the container's sensitivity: the higher it is, the less water (light) you need."
+          }
+        }
+      }
+    },
+    "**Réciprocité :** ouvrir d'un cran laisse entrer 2× plus de lumière → il faut un temps 2× plus court pour garder la même exposition." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Reziprozität:** Eine Blendenstufe öffnen lässt 2× mehr Licht ein → du brauchst eine 2× kürzere Zeit für dieselbe Belichtung."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Reciprocity:** opening one stop lets in 2× more light → you need a 2× shorter time to keep the same exposure."
+          }
+        }
+      }
+    },
+    "%@ %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ m" : {
+
+    },
+    "∞" : {
+
+    },
+    "∞ (illimitée)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "∞ (unbegrenzt)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "∞ (unlimited)"
+          }
+        }
+      }
+    },
+    "◂ meilleur compromis · %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "◂ bester Kompromiss · %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "◂ best compromise · %@"
+          }
+        }
+      }
+    },
+    "⚠︎ Dépassement : trop de lumière, même à 1/8000 s. Ferme l'ouverture ou baisse l'ISO." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠︎ Überschreitung: zu viel Licht, selbst bei 1/8000 s. Blende schließen oder ISO senken."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠︎ Overshoot: too much light, even at 1/8000 s. Stop down or lower the ISO."
+          }
+        }
+      }
+    },
+    "⚠︎ Dépassement : trop sombre, même à 8 s. Ouvre l'ouverture ou monte l'ISO." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠︎ Überschreitung: zu dunkel, selbst bei 8 s. Blende öffnen oder ISO erhöhen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠︎ Overshoot: too dark, even at 8 s. Open up or raise the ISO."
+          }
+        }
+      }
+    },
+    "✓ Réceptacle rempli au bon niveau. ISO %lld : trait plus bas, moins d'eau, atteint plus vite." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✓ Behälter bis zur richtigen Höhe gefüllt. ISO %lld: niedrigere Linie, weniger Wasser, schneller erreicht."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✓ Container filled to the right level. ISO %lld: lower line, less water, reached faster."
+          }
+        }
+      }
+    },
+    "✓ Réceptacle rempli au bon niveau. ISO 100 : le trait est haut, il fallait beaucoup d'eau." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✓ Behälter bis zur richtigen Höhe gefüllt. ISO 100: die Linie ist hoch, es brauchte viel Wasser."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✓ Container filled to the right level. ISO 100: the line is high, it needed a lot of water."
+          }
+        }
+      }
+    },
+    "💧 Reverser" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💧 Erneut gießen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💧 Pour again"
+          }
+        }
+      }
+    },
+    "💧 Verser (déclencher)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💧 Gießen (auslösen)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "💧 Pour (shutter)"
+          }
+        }
+      }
+    },
+    "🔒 FIGÉ" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🔒 FIXIERT"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🔒 LOCKED"
+          }
+        }
+      }
+    },
+    "À f/%@, il faut %@ s pour une expo correcte. Par rapport à f/%@, tu as fermé d'un cran → moitié de lumière → temps 2× plus long." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei f/%@ brauchst du %@ s für eine korrekte Belichtung. Gegenüber f/%@ hast du eine Stufe geschlossen → halbes Licht → 2× längere Zeit."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "At f/%@, you need %@ s for a correct exposure. Compared to f/%@, you closed one stop → half the light → 2× longer time."
+          }
+        }
+      }
+    },
+    "À f/%@, il faut %@ s. C'est ta plus grande ouverture : temps le plus court possible ici." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei f/%@ brauchst du %@ s. Das ist deine größte Blende: die kürzestmögliche Zeit hier."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "At f/%@, you need %@ s. This is your widest aperture: the shortest possible time here."
+          }
+        }
+      }
+    },
+    "À l'ouverture" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach Blende"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "By aperture"
+          }
+        }
+      }
+    },
+    "À la vitesse" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach Zeit"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "By shutter"
+          }
+        }
+      }
+    },
+    "APPAREIL" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "KAMERA"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CAMERA"
+          }
+        }
+      }
+    },
+    "ARBRE" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BAUM"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TREE"
+          }
+        }
+      }
+    },
+    "Autorise la caméra\ndans Réglages" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kamera erlauben\nin Einstellungen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow the camera\nin Settings"
+          }
+        }
+      }
+    },
+    "BARRIÈRE" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ZAUN"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FENCE"
+          }
+        }
+      }
+    },
+    "Bougie" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kerzenlicht"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Candlelight"
+          }
+        }
+      }
+    },
+    "Bougie (emoji)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🕯 Kerze"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🕯 Candle"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🕯 Bougie"
+          }
+        }
+      }
+    },
+    "Calcul (objectif & distance)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Berechnung (Objektiv & Distanz)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calculation (lens & distance)"
+          }
+        }
+      }
+    },
+    "Compromis autour de 1/125 — polyvalent, tenable à main levée." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kompromiss um 1/125 — vielseitig, aus der Hand haltbar."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compromise around 1/125 — versatile, handheld-safe."
+          }
+        }
+      }
+    },
+    "Contexte" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontext"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Context"
+          }
+        }
+      }
+    },
+    "Couples ouverture / vitesse" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blenden-/Zeit-Paare"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperture / speed pairs"
+          }
+        }
+      }
+    },
+    "Couvert" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bedeckt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Overcast"
+          }
+        }
+      }
+    },
+    "Distance" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Distanz"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Distance"
+          }
+        }
+      }
+    },
+    "Distance au sujet" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Distanz zum Motiv"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Distance to subject"
+          }
+        }
+      }
+    },
+    "Équilibré" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausgewogen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Balanced"
+          }
+        }
+      }
+    },
+    "EV %@" : {
+
+    },
+    "EV = lumière de la scène (à ISO 100). **+1 EV = 2× moins de lumière.**" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EV = Szenenlicht (bei ISO 100). **+1 EV = 2× weniger Licht.**"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EV = scene light (at ISO 100). **+1 EV = 2× less light.**"
+          }
+        }
+      }
+    },
+    "EXPO CORRECTE · ISO %lld" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "KORREKTE BELICHTUNG · ISO %lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CORRECT EXPOSURE · ISO %lld"
+          }
+        }
+      }
+    },
+    "Exposition : ouverture, vitesse et profondeur de champ" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belichtung: Blende, Zeit und Schärfentiefe"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exposure: aperture, shutter and depth of field"
+          }
+        }
+      }
+    },
+    "f/%@" : {
+
+    },
+    "f/%@ : grande profondeur — idéal paysage, tout est net." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "f/%@: große Tiefe — ideal für Landschaften, alles scharf."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "f/%@: large depth — ideal for landscapes, everything sharp."
+          }
+        }
+      }
+    },
+    "f/%@ : profondeur intermédiaire, polyvalente." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "f/%@: mittlere Tiefe, vielseitig."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "f/%@: intermediate depth, versatile."
+          }
+        }
+      }
+    },
+    "f/%@ : profondeur très courte — parfait pour un portrait avec fond fondu." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "f/%@: sehr geringe Tiefe — perfekt für ein Porträt mit unscharfem Hintergrund."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "f/%@: very shallow depth — perfect for a portrait with a blurred background."
+          }
+        }
+      }
+    },
+    "flou" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "unscharf"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "blurred"
+          }
+        }
+      }
+    },
+    "Focale" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brennweite"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Focal length"
+          }
+        }
+      }
+    },
+    "ƒ/%@" : {
+
+    },
+    "Golden hour" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Goldene Stunde"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Golden hour"
+          }
+        }
+      }
+    },
+    "Grande ouverture pour un arrière-plan flou ; la vitesse s'ajuste." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Große Blende für unscharfen Hintergrund; die Zeit passt sich an."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wide aperture for a blurred background; the speed adjusts."
+          }
+        }
+      }
+    },
+    "Intérieur" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Innenraum"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indoors"
+          }
+        }
+      }
+    },
+    "Intérieur clair" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Helle Innenräume"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bright indoors"
+          }
+        }
+      }
+    },
+    "ISO" : {
+
+    },
+    "ISO %lld : capteur %@ → %lld diaph. de lumière en moins qu'à ISO 100 → moins d'eau (trait plus bas). Appuie sur « Verser »." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ISO %lld: %@ Sensor → %lld Blendenstufen weniger Licht als ISO 100 → weniger Wasser (niedrigere Linie). Tippe auf „Gießen“."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ISO %lld: %@ sensor → %lld stops less light than ISO 100 → less water (lower line). Tap “Pour”."
+          }
+        }
+      }
+    },
+    "ISO 100 : capteur peu sensible → il faut beaucoup de lumière (trait haut). Appuie sur « Verser »." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ISO 100: wenig empfindlicher Sensor → braucht viel Licht (hohe Linie). Tippe auf „Gießen“."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ISO 100: low-sensitivity sensor → it needs a lot of light (high line). Tap “Pour”."
+          }
+        }
+      }
+    },
+    "L'analogie du robinet" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Wasserhahn-Analogie"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The tap analogy"
+          }
+        }
+      }
+    },
+    "Lecture sur l'objectif" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ablesen am Objektiv"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reading the lens"
+          }
+        }
+      }
+    },
+    "Live" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live"
+          }
+        }
+      }
+    },
+    "Lumière ambiante (EV)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Umgebungslicht (EV)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ambient light (EV)"
+          }
+        }
+      }
+    },
+    "Lumière de la scène" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szenenlicht"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scene light"
+          }
+        }
+      }
+    },
+    "Mesure" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Messung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meter"
+          }
+        }
+      }
+    },
+    "Mesure de la lumière" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belichtungsmessung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Light metering"
+          }
+        }
+      }
+    },
+    "Mise au point" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fokus"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Focus"
+          }
+        }
+      }
+    },
+    "MISE AU POINT (titre)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FOKUS"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FOCUS"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MISE AU POINT"
+          }
+        }
+      }
+    },
+    "Mode de mesure" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Messmodus"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metering mode"
+          }
+        }
+      }
+    },
+    "Moyenne" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mittelwert"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Average"
+          }
+        }
+      }
+    },
+    "Moyenne de l'image" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilddurchschnitt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Whole-image average"
+          }
+        }
+      }
+    },
+    "net" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "scharf"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "sharp"
+          }
+        }
+      }
+    },
+    "Net de … à …" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scharf von … bis …"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sharp from … to …"
+          }
+        }
+      }
+    },
+    "Nuageux clair" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leicht bewölkt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Light clouds"
+          }
+        }
+      }
+    },
+    "ouv." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bl."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ap."
+          }
+        }
+      }
+    },
+    "Ouv. & Profondeur" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blende & Tiefe"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperture & Depth"
+          }
+        }
+      }
+    },
+    "Ouv. & Vitesse" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blende & Zeit"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperture & Speed"
+          }
+        }
+      }
+    },
+    "ouvert à %lld %%" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld %% offen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld %% open"
+          }
+        }
+      }
+    },
+    "Ouverture" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blende"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperture"
+          }
+        }
+      }
+    },
+    "OUVERTURE (titre)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BLENDE"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APERTURE"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OUVERTURE"
+          }
+        }
+      }
+    },
+    "Ouverture et temps d'exposition" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blende und Belichtungszeit"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperture and exposure time"
+          }
+        }
+      }
+    },
+    "Partie centrale" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mittelbereich"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Center area"
+          }
+        }
+      }
+    },
+    "PHOTOLUX" : {
+
+    },
+    "Plein soleil" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pralle Sonne"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Full sun"
+          }
+        }
+      }
+    },
+    "Plein soleil (emoji)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pralle Sonne ☀️"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bright sun ☀️"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plein soleil ☀️"
+          }
+        }
+      }
+    },
+    "plus sensible" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "empfindlicher"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "more sensitive"
+          }
+        }
+      }
+    },
+    "Posemètre" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belichtungsmesser"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Light meter"
+          }
+        }
+      }
+    },
+    "Priorité" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Priorität"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Priority"
+          }
+        }
+      }
+    },
+    "Profondeur de champ" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schärfentiefe"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Depth of field"
+          }
+        }
+      }
+    },
+    "PROFONDEUR DE CHAMP (titre)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SCHÄRFENTIEFE"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DEPTH OF FIELD"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PROFONDEUR DE CHAMP"
+          }
+        }
+      }
+    },
+    "RÉCEPTACLE = CAPTEUR" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BEHÄLTER = SENSOR"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CONTAINER = SENSOR"
+          }
+        }
+      }
+    },
+    "Réglage conseillé" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empfohlene Einstellung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recommended setting"
+          }
+        }
+      }
+    },
+    "Robinet (ouverture)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hahn (Blende)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap (aperture)"
+          }
+        }
+      }
+    },
+    "ROBINET = OUVERTURE (titre)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HAHN = BLENDE"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TAP = APERTURE"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROBINET = OUVERTURE"
+          }
+        }
+      }
+    },
+    "Rue de nuit" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nachtstraße"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Night street"
+          }
+        }
+      }
+    },
+    "Sensibilité (ISO)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empfindlichkeit (ISO)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sensitivity (ISO)"
+          }
+        }
+      }
+    },
+    "Soleil voilé" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dunstige Sonne"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hazy sun"
+          }
+        }
+      }
+    },
+    "Spot" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spot"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spot"
+          }
+        }
+      }
+    },
+    "SUJET" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MOTIV"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SUBJECT"
+          }
+        }
+      }
+    },
+    "Sur l'échelle du milieu, ton **f/…** apparaît deux fois de part et d'autre du repère : à gauche le début de la zone nette, à droite la fin. Plus tu fermes, plus ils s'écartent." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf der mittleren Skala erscheint dein **f/…** zweimal beiderseits der Markierung: links der Anfang des scharfen Bereichs, rechts das Ende. Je weiter du abblendest, desto weiter rücken sie auseinander."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On the middle scale, your **f/…** appears twice on either side of the mark: on the left the start of the sharp zone, on the right the end. The more you stop down, the further they spread."
+          }
+        }
+      }
+    },
+    "Temps d'ouverture (vitesse)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnungszeit (Zeit)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open time (speed)"
+          }
+        }
+      }
+    },
+    "tenable à main levée" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "aus der Hand haltbar"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "handheld-safe"
+          }
+        }
+      }
+    },
+    "Touche l'image pour figer · mesure moyenne" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tippe aufs Bild zum Fixieren · Mittelwertmessung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap the image to lock · average metering"
+          }
+        }
+      }
+    },
+    "Touche l'image pour figer · mesure spot au centre" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tippe aufs Bild zum Fixieren · Spotmessung in der Mitte"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap the image to lock · spot metering at center"
+          }
+        }
+      }
+    },
+    "Touche l'image pour figer la mesure · spot au centre" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tippe aufs Bild, um die Messung zu fixieren · Spot in der Mitte"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap the image to lock the reading · spot at center"
+          }
+        }
+      }
+    },
+    "Touche pour déverrouiller la mesure" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tippen, um die Messung zu entsperren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap to unlock the reading"
+          }
+        }
+      }
+    },
+    "Toutes ces combinaisons donnent **la même exposition**. Choisis selon ton intention : ouverture pour le flou d'arrière-plan, vitesse pour figer le mouvement." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle diese Kombinationen ergeben **dieselbe Belichtung**. Wähle nach deiner Absicht: Blende für Hintergrundunschärfe, Zeit zum Einfrieren von Bewegung."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All these combinations give **the same exposure**. Choose based on your intent: aperture for background blur, speed to freeze motion."
+          }
+        }
+      }
+    },
+    "trépied conseillé" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stativ empfohlen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tripod advised"
+          }
+        }
+      }
+    },
+    "trépied nécessaire" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stativ nötig"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tripod required"
+          }
+        }
+      }
+    },
+    "très sensible" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "sehr empfindlich"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "very sensitive"
+          }
+        }
+      }
+    },
+    "Tu choisis l'ouverture ; la vitesse s'ajuste pour une expo correcte." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du wählst die Blende; die Zeit passt sich für eine korrekte Belichtung an."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You choose the aperture; the speed adjusts for a correct exposure."
+          }
+        }
+      }
+    },
+    "Tu choisis la vitesse ; l'ouverture s'ajuste pour une expo correcte." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du wählst die Zeit; die Blende passt sich für eine korrekte Belichtung an."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You choose the speed; the aperture adjusts for a correct exposure."
+          }
+        }
+      }
+    },
+    "Vitesse" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeit"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speed"
+          }
+        }
+      }
+    },
+    "Vitesse pour même expo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeit für gleiche Belichtung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speed for same exposure"
+          }
+        }
+      }
+    },
+    "Vitesse rapide pour figer le mouvement ; l'ouverture s'ajuste." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kurze Zeit zum Einfrieren von Bewegung; die Blende passt sich an."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fast shutter to freeze motion; the aperture adjusts."
+          }
+        }
+      }
+    },
+    "Zone de netteté" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schärfebereich"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zone of sharpness"
+          }
+        }
+      }
+    },
+    "ZONE DE NETTETÉ (titre)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SCHÄRFEBEREICH"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ZONE OF SHARPNESS"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ZONE DE NETTETÉ"
+          }
+        }
+      }
+    },
+    "Zone nette" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scharfer Bereich"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sharp zone"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
